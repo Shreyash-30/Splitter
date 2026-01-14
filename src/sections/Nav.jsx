@@ -1,7 +1,7 @@
 export default function Nav() {
   return (
     <>
-      <nav className="w-full h-25 px-4 m-0 flex items-center bg-[#377EF6]  shadow-md bg-opacity-50 backdrop-blur-sm ">
+      <nav className="w-full h-25 px-4 m-0 flex items-center bg-[#377DF5]  shadow-md bg-opacity-50 backdrop-blur-sm ">
         
         <h1 className="comic-relief-bold text-2xl md:text-4xl text-white  ">
           Splitter

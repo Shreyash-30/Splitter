@@ -1,18 +1,13 @@
 import { useState } from 'react'
-import Nav from './sections/Nav.jsx'
-import Hero from './sections/Hero.jsx'
-import Feed from './sections/Feed.jsx'
-import Footer from './sections/Footer.jsx'
+import Home from './pages/Home.jsx'
+import CreateGroup from './components/CreateGroup.jsx'
+import Trip from './sections/Trip.jsx'
 function App() {
   
 
   return (
     <>
-
-    <Nav/>
-    <Hero/>
-    <Feed/>
-    <Footer/>
+       <Trip/>  
     </>
   )
 }
